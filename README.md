@@ -1,32 +1,34 @@
-# Automatic-License-Plate-Recognition-C#
-
 <p align="center">
   <a href="https://play.google.com/store/apps/dev?id=7086930298279250852" target="_blank">
-    <img alt="" src="https://github-production-user-asset-6210df.s3.amazonaws.com/125717930/246971879-8ce757c3-90dc-438d-807f-3f3d29ddc064.png" width=500/>
+    <img alt="KBY-AI: face recognition, liveness detection, and ID verification SDKs" src="https://github-production-user-asset-6210df.s3.amazonaws.com/125717930/246971879-8ce757c3-90dc-438d-807f-3f3d29ddc064.png" width=500/>
   </a>  
 </p>
 
-### Our facial recognition algorithm is globally top-ranked by NIST in the FRVT 1:1 leaderboards. <span><img src="https://github.com/kby-ai/.github/assets/125717930/bcf351c5-8b7a-496e-a8f9-c236eb8ad59e" alt="badge" width="36" height="20"></span>  
-[Latest NIST FRVT evaluation report 2024-12-20](https://pages.nist.gov/frvt/html/frvt11.html)  
+# License Plate Recognition (ALPR/ANPR) SDK for C# and .NET
 
-![FRVT Sheet](https://github.com/user-attachments/assets/16b4cee2-3a91-453f-94e0-9e81262393d7)
+This repository demonstrates the KBY-AI automatic license plate recognition (ALPR/ANPR) SDK for C# and .NET on Windows. It uses deep learning to detect license plates in images and return the plate numbers through a simple API.
 
-#### 🆔 ID Document Liveness Detection - Linux - [Here](https://web.kby-ai.com)  <span><img src="https://github.com/kby-ai/.github/assets/125717930/bcf351c5-8b7a-496e-a8f9-c236eb8ad59e" alt="badge" width="36" height="20"></span>
-#### 🤗 Hugging Face - [Here](https://huggingface.co/kby-ai)
-#### 📚 Product & Resources - [Here](https://github.com/kby-ai/Product)
-#### 🛟 Help Center - [Here](https://docs.kby-ai.com)
-#### 💼 KYC Verification Demo - [Here](https://github.com/kby-ai/KYC-Verification-Demo-Android)
-#### 🙋‍♀️ Docker Hub - [Here](https://hub.docker.com/u/kbyai)
-### Documentation
+The SDK can be customized to meet your specific requirements.
 
-# Automatic-License-Plate-Recognition-C#
-## Overview
+## Resources
 
-This repository demonstrates  `ANPR/ALPR(Automatic Number/License Plate Recognition)` SDK C#.Net version with unmatched accuracy and precision by applying `SOTA(State-of-the-art)` deep learning techniques. </br>
-`KBY-AI`'s `LPR` solutions utilizes artificial intelligence and machine learning to greatly surpass legacy solutions. Now, in real-time, users can receive a vehicle's plate number through `API`.
-> We can customize the `SDK` to align with customer's specific requirements.
+- **Online demo:** [web.kby-ai.com](https://web.kby-ai.com)
+- **Documentation:** [KBY-AI Help Center](https://docs.kby-ai.com)
+- **Docker Hub:** [KBY-AI Docker images](https://hub.docker.com/u/kbyai)
+- **Hugging Face:** [KBY-AI on Hugging Face](https://huggingface.co/kby-ai)
+- **All products:** [KBY-AI product catalog](https://github.com/kby-ai/Product)
+- **KYC demo:** [KYC Verification Demo for Android](https://github.com/kby-ai/KYC-Verification-Demo-Android)
 
-### ◾License Plate Recognition SDK Product List
+## NIST FRTE Evaluation
+
+KBY-AI's face recognition algorithm is ranked among the top performers in the NIST Face Recognition Technology Evaluation (FRTE) 1:1, formerly known as FRVT. See the [NIST FRTE 1:1 report](https://pages.nist.gov/frvt/html/frvt11.html).
+
+![KBY-AI results in the NIST FRTE 1:1 evaluation, 2024-12-20](https://github.com/user-attachments/assets/16b4cee2-3a91-453f-94e0-9e81262393d7)
+
+## Documentation
+
+### License Plate Recognition SDK Repositories
+
   | No.      | Repository | SDK Details | Status |
   |------------------|------------------|------------------|------------------|
   | 1        | [LPR - Linux](https://github.com/kby-ai/Automatic-License-Plate-Recognition-Docker)    | License Plate Recognition Linux SDK | Available |
@@ -36,28 +38,37 @@ This repository demonstrates  `ANPR/ALPR(Automatic Number/License Plate Recognit
   | 5        | [LPR - Android](https://github.com/kby-ai/Automatic-License-Plate-Recognition-Android)    | License Plate Recognition Android SDK | Available |
   | 6        | [LPR - iOS](https://github.com/kby-ai/Automatic-License-Plate-Recognition-iOS)    | License Plate Recognition iOS SDK | Available |
 
-> To get more products, please visit products [here](https://github.com/kby-ai):<br/>
+> Explore more KBY-AI SDKs in the [KBY-AI product catalog](https://github.com/kby-ai/Product).
 
 ## Try the API
-To try `KBY-AI` `ALPR` online, please visit [here](https://web.kby-ai.com/)
-## Screenshot
-> Please click on `Open` button and choose a image file to see the performance.
-  ![image](https://github.com/user-attachments/assets/0e5f7989-ee7c-4ddf-98cd-71c568429eeb)
+
+Try the KBY-AI ALPR SDK in the [online demo](https://web.kby-ai.com/).
+
+## Screenshots
+
+Click **Open** and choose an image file to try the SDK.
+  ![C# license plate recognition example](https://github.com/user-attachments/assets/0e5f7989-ee7c-4ddf-98cd-71c568429eeb)
 
 ## SDK License
-This project demonstrates `KBY-AI`'s `License Plate Recognition Server SDK`, which requires a license per machine.</br>
-- To use the latest update, plesae contact `KBY-AI` team.</br>
-- To request the license, please provide us with the `machine code` obtained from the `getMachineCode` function.</br>
-- Ensure you copy the `license.txt` file to the `bin/Debug/net8.0-windows` folder, as shown in the image below:</br>
- ![image](https://github.com/user-attachments/assets/66f4ad73-a418-4a59-9722-1854180fdb76)
 
-#### Please contact us:</br>
-🧙`Email:` contact@kby-ai.com</br>
-🧙`Telegram:` [@kbyaisupport](https://t.me/kbyaisupport)</br>
-🧙`WhatsApp:` [+1 (334) 840-2323](https://wa.me/+13348402323)</br>
-🧙`Discord:` [KBY-AI Community](https://discord.gg/dRQgmnEDR)</br>
+This SDK requires a license for each machine it runs on.
+
+- Contact the KBY-AI team to get the latest update.
+- Send us the machine code returned by `getMachineCode` to request a license.
+- Copy the `license.txt` file to the `bin/Debug/net8.0-windows` folder, as shown below:
+ ![C# license plate recognition example](https://github.com/user-attachments/assets/66f4ad73-a418-4a59-9722-1854180fdb76)
+
+## Contact
+
+For licensing, integration support, or custom development, contact the KBY-AI team:
+
+- **Email:** [contact@kby-ai.com](mailto:contact@kby-ai.com)
+- **Telegram:** [@kbyaisupport](https://t.me/kbyaisupport)
+- **WhatsApp:** [+1 (334) 840-2323](https://wa.me/+13348402323)
+- **Discord:** [KBY-AI Community](https://discord.gg/dRQgmnEDR)
 
 ## Performance Video
 
-You can visit our YouTube video for `ANPR/ALPR` model's performance [here](https://www.youtube.com/watch?v=sLBYxgMdXlA) to see how well our demo app works.</br></br>
-[![ANPR/ALPR Demo](https://img.youtube.com/vi/sLBYxgMdXlA/0.jpg)](https://www.youtube.com/watch?v=sLBYxgMdXlA)</br>
+Watch the [demo video on YouTube](https://www.youtube.com/watch?v=sLBYxgMdXlA) to see it in action.
+
+[![C# license plate recognition demo video](https://img.youtube.com/vi/sLBYxgMdXlA/0.jpg)](https://www.youtube.com/watch?v=sLBYxgMdXlA)
